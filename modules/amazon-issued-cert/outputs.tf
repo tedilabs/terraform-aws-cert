@@ -47,7 +47,7 @@ output "key_algorithm" {
 }
 
 output "certificate_transparency_logging_enabled" {
-  description = "Whether or not the certificate transparency logging is enabled."
+  description = "Whether or not the certificate transparency logging is enabled. Deprecated: ACM records all public certificates in a certificate transparency log. This output will be removed in a future release."
   value       = var.certificate_transparency_logging_enabled
 }
 
